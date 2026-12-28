@@ -11,3 +11,7 @@
 	path = locales
 	url = https://github.com/pagefaultgames/pokerogue-locales.git
 	branch = main
+[submodule "<submodule-path>"]
+	branch = beta
+[submodule "https://github.com/Jimmy-B3/pokerogue-assets.git"]
+	branch = beta
