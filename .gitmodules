@@ -5,7 +5,7 @@
 
 [submodule "assets"]
 	path = assets
-	url = https://github.com/pagefaultgames/pokerogue-assets.git
+	url = https://github.com/Jimmy-B3/pokerogue-assets.git
 	branch = beta
 [submodule "locales"]
 	path = locales
